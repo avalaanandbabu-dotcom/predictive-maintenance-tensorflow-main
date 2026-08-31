@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Test
+.pytest_cache/
+
+# Data (optional: ignore large files if needed)
+# *.mat
+
+# C-MAPSS data (download with scripts/download_cmapss.py)
+data/cmapss/*.txt
+
+# Trained models (train locally with scripts/train.py)
+models/*.keras
+models/*.npz
